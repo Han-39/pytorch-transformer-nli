@@ -1,0 +1,56 @@
+{
+  "model": "IDEA-CCNL/Erlangshen-Roberta-110M-NLI",
+  "dataset": "OCNLI development set (CLUE; CSV conversion Fred666/ocnli)",
+  "dataset_url": "https://huggingface.co/datasets/Fred666/ocnli",
+  "evaluated_rows": 10097,
+  "limit": 0,
+  "sampling": "all",
+  "seed": 2026,
+  "batch_size": 64,
+  "device": "cpu",
+  "elapsed_seconds": 265.4755963,
+  "label_order": [
+    "CONTRADICTION",
+    "NEUTRAL",
+    "ENTAILMENT"
+  ],
+  "accuracy": 0.8993760522927602,
+  "macro_f1": 0.9000776694516185,
+  "per_label": {
+    "CONTRADICTION": {
+      "precision": 0.9363551692021111,
+      "recall": 0.904619076184763,
+      "f1": 0.9202135774218154,
+      "support": 3334
+    },
+    "NEUTRAL": {
+      "precision": 0.8519955654101996,
+      "recall": 0.8915313225058005,
+      "f1": 0.8713151927437642,
+      "support": 3448
+    },
+    "ENTAILMENT": {
+      "precision": 0.9152386780905752,
+      "recall": 0.902262443438914,
+      "f1": 0.9087042381892755,
+      "support": 3315
+    }
+  },
+  "confusion_matrix": {
+    "CONTRADICTION": {
+      "CONTRADICTION": 3016,
+      "NEUTRAL": 260,
+      "ENTAILMENT": 58
+    },
+    "NEUTRAL": {
+      "CONTRADICTION": 155,
+      "NEUTRAL": 3074,
+      "ENTAILMENT": 219
+    },
+    "ENTAILMENT": {
+      "CONTRADICTION": 50,
+      "NEUTRAL": 274,
+      "ENTAILMENT": 2991
+    }
+  }
+}

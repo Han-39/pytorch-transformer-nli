@@ -1,0 +1,4 @@
+# Runtime: the model, tokenizer and inference all use PyTorch plus the stdlib.
+torch>=2.1
+# Optional convenience for download_checkpoint.py (not imported by the model).
+huggingface_hub>=0.23

@@ -1,0 +1,4 @@
+# Only for the optional compare_with_transformers.py numerical sanity check.
+# The main project does NOT import or require Hugging Face Transformers.
+-r requirements.txt
+transformers==4.46.3
